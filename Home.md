@@ -1,4 +1,15 @@
-Below is some information on the Champ eSports domain, including guides, FAQs, and common errors. If something is unclear or you have any suggestions or questions, please shoot me a message on Discord (@monstrahh).
+Below is some information on the Champ eSports domain, including guides, FAQs, and common errors. If something is unclear about the documentation or you have any suggestions, please shoot me a message on Discord (@monstrahh).
+
+# Contacts
+>If you have any questions, issues, or suggestions surrounding the server, these are the people you can contact on Discord! Please message administrators before going to Christian unless you 100% know it's something that the admins don't have the authority to do. 
+
+<ins>Current Administrators</ins>
+* Kel Kruk - @monstrahh
+* Mark Headley - @ashton87
+* Jack Mylen - @armoredharp
+
+<ins>Director of eSports</ins>
+* Christian Konczal - @coolrichton
 
 # Guides
 * [[Creating a New User]]  
